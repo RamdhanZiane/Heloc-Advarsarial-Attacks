@@ -1,0 +1,12 @@
+{
+    "num_threads": 8,
+    "inputs": "RF_attack/data/heloc.test",
+    "model": "RF_attack/models/heloc.json",
+    "num_classes": 2,
+    "num_features": 23,
+    "feature_start": 0,
+    "num_point": 100,
+    "num_attack_per_point": 5,
+    "norm_type": 2,
+    "search_mode": "kantchelian"
+}
